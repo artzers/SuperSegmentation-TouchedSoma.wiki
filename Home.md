@@ -11,7 +11,7 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 ### Instructions for use
 1.
 
-![](Pictures/Option.png)
+                                                               ![](Pictures/Option.png)
 
 On the left is the Option parameter function setting panel, which is three modules of training, prediction and visualization, and the right artboard provides visual display and interactive functions.First click the Open Image button in the left Image Option function option bar to open the TIFF three-dimensional image, click Open Label to open the annotation file, and click Save Label to save the annotation information of each layer separately. Click Create orig or Create bin to synthesize a two-dimensional TIF into a three-dimensional TIF image.
 
