@@ -10,7 +10,7 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 2.Hardware requirements:We recommend running on CPU Intel Core i5-8300H, memory 8 GB DDR4, graphics NVIDIA Geforce RTX 1060.
 ### Instructions for use
 1.On the left is the Option parameter function setting panel, which is three modules of training, prediction and visualization, and the right artboard provides visual display and interactive functions.First click the Open Image button in the left Image Option function option bar to open the TIFF three-dimensional image, click Open Label to open the annotation file, and click Save Label to save the annotation information of each layer separately. Click Create orig or Create bin to synthesize a two-dimensional TIF into a three-dimensional TIF image.
-
+![Option function]("C:\Users\cbl\Desktop\屏幕截图 2023-03-02 101727.png")
 2.Below the Training toolbar, you can set the sample mean and sample variance, where the value of 35.00 is for demonstration only, please change it according to your needs. Orig Path and Lable Path select the original image path and the callout file path respectively, and Set Save Path sets the save path of the file. Click Train to start training the network. PyCharm will display the training situation synchronously. During training, select the Enable Visdom option to view the visual analysis of the training process in Visdom.
 
 3.In the Prediction menu, you can first set the sample mean and sample variance, click the "Open PTH" button, select the model data to be used, the network parameter model file extension is named pth, and choose to use CPU or GPU for prediction.
