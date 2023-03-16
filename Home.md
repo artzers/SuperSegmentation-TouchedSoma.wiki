@@ -13,7 +13,7 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 
 2.Below the Training toolbar, you can set the sample mean and sample variance, where the value of 35.00 is for demonstration only, please change it according to your needs. Orig Path and Lable Path select the original image path and the callout file path respectively, and Set Save Path sets the save path of the file. Click Train to start training the network. PyCharm will display the training situation synchronously. During training, select the Enable Visdom option to view the visual analysis of the training process in Visdom.
 
-3.In the Prediction menu, you can first set the sample mean and sample variance, click the "Open PTH" button, select the model data to be used, the network parameter model file extension is named pth, and choose to use CPU or GPU for prediction.
+3.In the Prediction menu, you can first set the sample mean and sample variance, click the openImage button to select the original image of the prediction and click the "Open PTH" button, select the model data to be used, the network parameter model file extension is named pth, and choose to use CPU or GPU for prediction.The resulting prediction image will be in the /our/test folder.You can compare the predicted image with the original image in the Amira software and observe the prediction results.
 ## Note for Data
 The three-dimensional image data used by this software has a depth of 64 in the z direction.If the data image TIF depth is not 64, It will cause problems in SuperSegmentation-TouchedSoma. 
 ## License
