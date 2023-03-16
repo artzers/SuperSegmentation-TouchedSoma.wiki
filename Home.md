@@ -11,7 +11,7 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 ### Instructions for use
 1.On the left is the Option parameter function setting panel, which is three modules of training, prediction and visualization, and the right artboard provides visual display and interactive functions.First click the Open Image button in the left Image Option function option bar to open the TIFF three-dimensional image, click Open Label to open the annotation file, and click Save Label to save the annotation information of each layer separately. Click Create orig or Create bin to synthesize a two-dimensional TIF into a three-dimensional TIF image.
 
-![111](Pictures/Option.png)
+![](Pictures/Option.png)
 
 2.Below the Training toolbar, you can set the sample mean and sample variance, where the value of 35.00 is for demonstration only, please change it according to your needs. Orig Path and Lable Path select the original image path and the callout file path respectively, and Set Save Path sets the save path of the file. Click Train to start training the network. PyCharm will display the training situation synchronously. During training, select the Enable Visdom option to view the visual analysis of the training process in Visdom.
 
